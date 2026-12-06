@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# secrets — real keys live in ~/.config/watch/.env
+.env
+.env.local
+
+# run artefacts
+out/
+dist/
+*.log
+.DS_Store
+Thumbs.db
